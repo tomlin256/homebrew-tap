@@ -23,5 +23,11 @@ jobs:
             echo "No casks published yet"
             exit 0
           fi
-          brew style "${casks[@]}"
-          brew audit --cask --strict "${casks[@]}"
+          brew tap tomlin256/tap "$GITHUB_WORKSPACE"
+          for cask in "${casks[@]}"; do
+            token="${cask##*/}"
+            name="tomlin256/tap/${token%.rb}"
+            brew trust --cask "$name"
+            brew style "$name"
+            brew audit --cask --strict "$name"
+          done
