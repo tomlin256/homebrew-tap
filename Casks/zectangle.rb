@@ -1,11 +1,11 @@
 cask "zectangle" do
-  version "2.0.6.2"
-  sha256 "0615dc0a0781876e58652661a46f5c57d8377f0b767aba4afd3f841e3db7f4b4"
+  version "2.0.6.3"
+  sha256 "152cf2889cd015221c7216a79307203e33a0a77ceae39f17c5ba3c6ea634f02e"
 
-  url "https://github.com/tomlin256/Rectangle/releases/download/v#{version}/Zectangle-#{version}.zip"
+  url "https://github.com/tomlin256/zectangle/releases/download/v#{version}/Zectangle-#{version}.zip"
   name "Zectangle"
   desc "Window manager with snap zones, forked from Rectangle"
-  homepage "https://github.com/tomlin256/Rectangle"
+  homepage "https://github.com/tomlin256/zectangle"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
@@ -23,7 +23,7 @@ cask "zectangle" do
 
   caveats <<~EOS
     Zectangle is a fork of Rectangle by Ryan Hanson, which is based on Spectacle.
-    It is not affiliated with or supported by either. Its windows still say Rectangle.
+    It is not affiliated with or supported by either.
 
     It is self-signed, not notarized, so macOS blocks its first open.
     To open it anyway, try to open it once, then allow it under Open Anyway in
