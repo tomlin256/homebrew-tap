@@ -1,6 +1,6 @@
 cask "zectangle" do
-  version "2.0.6.1"
-  sha256 "75622892a34c916faf1172885f06f50b1f61178dfa2827cf8911f097042ee691"
+  version "2.0.6.2"
+  sha256 "0615dc0a0781876e58652661a46f5c57d8377f0b767aba4afd3f841e3db7f4b4"
 
   url "https://github.com/tomlin256/Rectangle/releases/download/v#{version}/Zectangle-#{version}.zip"
   name "Zectangle"
