@@ -1,6 +1,6 @@
 cask "brew-manager" do
-  version "0.4.0"
-  sha256 "f2fb29a37f6f692268e57cad0780d33b5ec6c32f617405cb3c4d8068cd811212"
+  version "0.5.0"
+  sha256 "4627b395316fc37c0b4323e60adf47318f263d11b551a2568877c10b47a1d4ba"
 
   url "https://github.com/tomlin256/brew-manager/releases/download/v#{version}/Brew-Manager-#{version}-arm64.dmg"
   name "Brew Manager"
