@@ -1,6 +1,6 @@
 cask "brew-manager" do
-  version "0.3.1"
-  sha256 "2e898397ef158747a00e950b23b883cd92e31ab7a8b95e9817f8e1726623ed6a"
+  version "0.4.0"
+  sha256 "f2fb29a37f6f692268e57cad0780d33b5ec6c32f617405cb3c4d8068cd811212"
 
   url "https://github.com/tomlin256/brew-manager/releases/download/v#{version}/Brew-Manager-#{version}-arm64.dmg"
   name "Brew Manager"
@@ -16,7 +16,7 @@ cask "brew-manager" do
 
   zap trash: [
     "~/Library/Application Support/brew-manager",
-    "~/Library/Logs/brew-manager.log",
+    "~/Library/Logs/brew-manager.log*",
   ]
 
   caveats <<~EOS
