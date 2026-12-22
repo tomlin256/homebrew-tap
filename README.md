@@ -24,7 +24,7 @@ Install the app on an Apple Silicon Mac with macOS 14 or later:
 brew install --cask tomlin256/tap/zectangle
 ```
 
-Zectangle is a window manager with snap zones. It is [a fork](https://github.com/tomlin256/Rectangle) of
+Zectangle is a window manager with snap zones. It is [a fork](https://github.com/tomlin256/zectangle) of
 [Rectangle](https://github.com/rxhanson/Rectangle) by Ryan Hanson, which is based on Spectacle, and it is not
 affiliated with or supported by either.
 
